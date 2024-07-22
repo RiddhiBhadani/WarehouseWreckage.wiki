@@ -1,5 +1,3 @@
-
-***
 ### Warehouse Wreckage
 
 **Game Engine:** Unreal Engine 5  
@@ -20,5 +18,3 @@ The primary objective of Warehouse Wreckage is to strategically utilize a limite
 - **Interactive Environment:** The warehouse environment features destructible elements and interactive objects, providing dynamic gameplay experiences with each playthrough.
 
 **Level Building** : Create Warehouse in unreal editor itself using Geometry Brushes, Lightings and also brought some external assets from Epic Marketplace
-
-***
